@@ -1,0 +1,38 @@
+# dependencies
+node_modules/
+
+# build outputs
+.next/
+.vercel/
+out/
+*.tsbuildinfo
+
+# env
+.env
+.env.local
+.env*.local
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# os
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+
+# validation outputs
+scripts/out/*.geojson
+scripts/out/*.html
+scripts/out/*.csv
+
+# 内部設計メモ (公開不要)
+docs/
+
+# 一時スクリプト・スクラッチパッド
+scratch/
